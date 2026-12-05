@@ -186,8 +186,8 @@ CALENDARIO_ASSEMBLEA_45 = ("https://documenti.camera.it/apps/commonServices/getD
 NOVITA = [
     {"data": "05/12/2026", "titolo": "Decreto sicurezza: modifiche approvate in Commissione",
      "novita": "**Cosa cambia:** il 2/12/2026 la Commissione Giustizia della Camera ha approvato emendamenti al disegno di legge di conversione del D.L. 190/2026 (AC 3159-A). "
-               "Per esempio: nel nuovo art. 420-bis c.p. la pena massima passa da 5 a 7 anni; il danneggiamento commesso da tre o più persone diventa un'aggravante dell'art. 635 c.p., al posto del nuovo art. 635.1 (cinque o più persone); "
-               "un nuovo art. 7-bis prevede l'account autonomo sui social network dai 15 anni (dai 13 con un account collegato a un genitore). "
+               "Per esempio: nel nuovo art. 420-bis c.p. la pena massima passerebbe da 5 a 7 anni; al posto del nuovo art. 635.1 (gruppo organizzato di almeno cinque persone) un nuovo comma dell'art. 635 c.p. punirebbe il danneggiamento commesso da tre o più persone con la reclusione da 1 a 4 anni e la multa fino a 9.000 €; "
+               "un nuovo art. 7-bis consentirebbe l'account autonomo sui social network dai 15 anni (dai 13 con un account collegato a un genitore). "
                "Sono modifiche proposte: entrerebbero in vigore solo con la legge di conversione; fino ad allora il decreto resta in vigore nel testo del 22/10/2026 "
                f"([testo AC 3159-A]({TESTO_3159A}); [bollettino della II Commissione del 2/12/2026, pp. 56-60]({BOLL_II_0212}); "
                "[art. 15, c. 5, L. 400/1988](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1988-08-23;400~art15)). [FATTO · Alta]",
@@ -197,7 +197,7 @@ NOVITA = [
               f"([scheda AC 3159]({SCHEDA_3159}); [bollettino della II Commissione del 2/12/2026, p. 55]({BOLL_II_0212}); "
               f"[bollettino della V Commissione del 3/12/2026, pp. 32-34]({BOLL_V_0312}); [resoconto sommario della seduta n. 757 del 4/12/2026]({SEDUTA_757}); "
               f"[calendario dell'Assemblea, dicembre 2026]({CALENDARIO_ASSEMBLEA_45})). [FATTO · Alta] "
-              "Non risulta ancora se il Governo porrà la fiducia, né il testo finale o il calendario del Senato. [DA VERIFICARE]",
+              "[DA VERIFICARE] Gli orari sono stati fissati prima del rinvio del 4/12: poiché la fiducia non è stata ancora posta, possono cambiare (sulla fiducia si vota per appello nominale «non prima di ventiquattro ore, salvo diverso accordo fra i Gruppi», [art. 116, c. 3, Regolamento della Camera](https://www.camera.it/application/xmanager/projects/camera/file/conoscere_la_camera/regolamento_camera_25_settembre_2012.pdf)). Non risulta ancora se il Governo porrà la fiducia, né il testo finale o il calendario del Senato.",
      "link": [("Decreto sicurezza: modifiche e stato", "decreto.html#modifiche-approvate-in-commissione-il-2-dicembre"), ("Stato degli atti", "stato.html#decreto-sicurezza--dl-22-ottobre-2026-n-190")]},
     {"data": "05/12/2026", "titolo": "Manovra 2027: iniziate le votazioni in V Commissione",
      "novita": "**Cosa cambia:** per ora nulla nel testo. Il 3/12/2026 la V Commissione (Bilancio) della Camera ha iniziato a votare le proposte emendative all'AC 3174-bis: fino all'art. 22 sono state respinte, ritirate o accantonate; nessun emendamento è stato approvato. "
@@ -251,7 +251,8 @@ TEMI_HOME = [
 # «A che punto sono le leggi»: prossime scadenze, in ordine di data (dalla pagina Stato degli atti).
 SCADENZE = [
     "**9 dicembre 2026** · Decreto sicurezza (AC 3159): il calendario dell'Aula della Camera prevede, alle 12, le dichiarazioni di voto sulla preannunciata questione di fiducia e, alle 13:45, la votazione per appello nominale; il 4/12/2026 la fiducia non è stata posta "
-    f"([calendario dell'Assemblea, dicembre 2026]({CALENDARIO_ASSEMBLEA_45}); [resoconto sommario della seduta n. 757]({SEDUTA_757})). [FATTO · Alta]",
+    f"([calendario dell'Assemblea, dicembre 2026]({CALENDARIO_ASSEMBLEA_45}); [resoconto sommario della seduta n. 757]({SEDUTA_757})). [FATTO · Alta] "
+    "[DA VERIFICARE] Gli orari sono stati fissati prima del rinvio del 4/12: poiché la fiducia non è stata ancora posta, possono cambiare (sulla fiducia si vota per appello nominale «non prima di ventiquattro ore, salvo diverso accordo fra i Gruppi», [art. 116, c. 3, Regolamento della Camera](https://www.camera.it/application/xmanager/projects/camera/file/conoscere_la_camera/regolamento_camera_25_settembre_2012.pdf)).",
     "**18 dicembre 2026** · Manovra 2027: il calendario dell'Aula della Camera prevede l'inizio dell'esame dell'AC 3174-bis "
     f"([calendario dell'Assemblea, dicembre 2026]({CALENDARIO_ASSEMBLEA_45})). [FATTO · Alta]",
     "**21 dicembre 2026** · Decreto sicurezza (D.L. 190/2026): termine per la conversione in legge, altrimenti il "
