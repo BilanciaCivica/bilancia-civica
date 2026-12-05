@@ -16,7 +16,7 @@ Riunione, manifestazione e sciopero: cosa dice la legge, cosa è protetto, cosa 
 :::
 
 ::: stato
-**Decreto sicurezza:** [D.L. 22 ottobre 2026, n. 190](https://www.gazzettaufficiale.it/eli/id/2026/10/22/26G00214/SG), GU n. 246 del 22/10/2026, **in vigore dal 23/10/2026**; conversione entro il 21/12/2026. Il Parlamento può modificarlo. [FATTO · Alta]
+**Decreto sicurezza:** [D.L. 22 ottobre 2026, n. 190](https://www.gazzettaufficiale.it/eli/id/2026/10/22/26G00214/SG), GU n. 246 del 22/10/2026, **in vigore dal 23/10/2026**; conversione entro il 21/12/2026. Il Parlamento può modificarlo: il 2/12/2026 la Commissione Giustizia della Camera ha approvato [modifiche al testo](decreto.html#modifiche-approvate-in-commissione-il-2-dicembre), non ancora in vigore; questa pagina descrive il decreto in vigore. [FATTO · Alta]
 :::
 
 **Le schede pratiche:**

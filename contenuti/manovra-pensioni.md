@@ -27,6 +27,8 @@ indice: si
 
 [FATTO · Alta] L'[art. 51, c. 2](https://documenti.camera.it/apps/commonServices/getDocumento.ashx?sezione=lavori&tipoDoc=testo_pdl&idlegislatura=19&codice=leg.19.pdl.camera.3174-bis.19PDL0221760) prevede che il beneficio non sia cumulabile con redditi di lavoro dipendente o autonomo, salvo il lavoro autonomo occasionale nel limite di 5.000 euro lordi annui.
 
+[FATTO · Alta] Il 3/12/2026 il Governo ha depositato in V Commissione l'emendamento **51.11** all'art. 51: estende le disposizioni del c. 1 anche a chi ha il primo accredito contributivo dal 1° gennaio 1996, a condizione che l'importo della pensione, calcolato sul montante contributivo, non sia inferiore all'importo soglia dell'art. 24, c. 7, D.L. 201/2011, e indica un incremento dell'autorizzazione di spesa di cui all'art. 1, c. 186, L. 232/2016 di 181,3 milioni di euro per il 2027, 372,4 per il 2028, 352,4 per il 2029, 302,4 per il 2030, 171,5 per il 2031 e 30,1 per il 2032. È una proposta, non approvata: il termine per i subemendamenti è il 7/12/2026 alle ore 16 ([allegato 3 del bollettino della V Commissione del 3/12/2026](https://documenti.camera.it/leg19/resoconti/commissioni/bollettini/pdf/2026/12/03/leg.19.bol0775.data20261203.com05.pdf); [convocazione](https://www.camera.it/leg19/1099?shadow_organo_parlamentare=3505)). [DA VERIFICARE] Se sarà approvato e in quale testo.
+
 [DA VERIFICARE] Il testo vigente dei commi 179-186 dell'art. 1 della L. 232/2016 e il requisito anagrafico oggi in vigore. Verifica: [Normattiva](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2016-12-11;232) e [dossier](https://documenti.camera.it/leg19/dossier/Pdf/ID0016vol1.pdf).
 
 ## Fondo per l'uscita dal lavoro (art. 52)

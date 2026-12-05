@@ -48,7 +48,7 @@ Questa pagina è una **scheda completa di esempio**: mostra in un solo posto eti
 [DA VERIFICARE]
 
 - **Minori e fermo preventivo:** non è chiaro se il fermo possa riguardare i minori di 14 anni. Il nuovo comma non fissa un'età minima e la soglia dei 16 anni introdotta dal decreto riguarda le misure cautelari per i minorenni (art. 19, c. 2, DPR 448/1988) [FATTO · Alta]; l'ANSA aveva scritto «solo se hanno compiuto 16 anni». Per il divieto di radunarsi il testo indica i 14 anni. Manca: dossier parlamentari sull'AC 3159 o circolari. Verifica: camera.it e Normattiva.
-- Come verranno applicate le formule «gruppo che opera in modo organizzato anche occasionalmente» e «luoghi con consistente afflusso»: mancano modifiche in conversione, circolari e prime decisioni dei giudici. Verifica: monitoraggio fino al 21/12/2026.
+- Come verranno applicate le formule «gruppo che opera in modo organizzato anche occasionalmente» e «luoghi con consistente afflusso»: le [modifiche approvate in Commissione il 2/12/2026](decreto.html#modifiche-approvate-in-commissione-il-2-dicembre) non sono ancora in vigore e il testo finale dipende dal voto dell'Aula e del Senato; mancano circolari e prime decisioni dei giudici. Verifica: monitoraggio fino al 21/12/2026.
 
 ## 5. Irretroattività
 
