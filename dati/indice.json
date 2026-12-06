@@ -4,7 +4,7 @@
   "repository": "https://github.com/BilanciaCivica/bilancia-civica",
   "documentazione": "https://github.com/BilanciaCivica/bilancia-civica/blob/main/DATI.md",
   "versione_schema": "1.0.3",
-  "generato_il": "2026-11-26T14:45:00+01:00",
+  "generato_il": "2026-12-05T18:45:00+01:00",
   "licenza": {
     "testi": "CC BY-SA 4.0",
     "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.it",
@@ -12,7 +12,7 @@
     "esclusioni": "Sono esclusi dalla licenza i testi degli atti ufficiali, non protetti dal diritto d'autore (art. 5 L. 633/1941), e le citazioni di terzi, che restano dei rispettivi autori (art. 70 L. 633/1941)."
   },
   "avvertenza": "Contenuti informativi, non consulenza legale. Le fonti ufficiali restano il riferimento; per un caso concreto è opportuno rivolgersi a un avvocato, a un sindacato, a un patronato o a un'associazione di tutela dei diritti.",
-  "testi_aggiornati_al": "26/11/2026, ore 14:45 (ora di Roma)",
+  "testi_aggiornati_al": "05/12/2026, ore 18:45 (ora di Roma)",
   "nota_generato_il": "Coincide con la data di aggiornamento dei testi: due generazioni dagli stessi testi producono file identici.",
   "etichette": {
     "FATTO": "si può controllare sulla fonte indicata (legge, sentenza, atto ufficiale)",
@@ -21,55 +21,55 @@
     "DA VERIFICARE": "non ancora confermato da una fonte ufficiale: diciamo cosa manca"
   },
   "conteggi": {
-    "affermazioni": 597,
+    "affermazioni": 634,
     "per_etichetta": {
-      "FATTO": 469,
+      "FATTO": 495,
       "STIMA": 14,
       "INTERPRETAZIONE": 17,
-      "DA VERIFICARE": 97
+      "DA VERIFICARE": 108
     },
     "per_tema": {
       "presidi": 71,
       "cortei": 42,
-      "sciopero": 65,
-      "decreto-sicurezza": 122,
-      "autotrasporto": 10,
-      "legge-di-bilancio": 67,
-      "bollo-auto": 75,
+      "sciopero": 67,
+      "decreto-sicurezza": 146,
+      "autotrasporto": 14,
+      "legge-di-bilancio": 69,
+      "bollo-auto": 73,
       "diesel-euro5": 49,
-      "generale": 96
+      "generale": 103
     },
     "per_pagina": {
-      "index.html": 8,
+      "index.html": 13,
       "diritti.html": 48,
       "presidio.html": 14,
       "corteo.html": 27,
       "sciopero.html": 6,
-      "decreto.html": 27,
+      "decreto.html": 41,
       "esempio.html": 20,
-      "stato.html": 54,
+      "stato.html": 65,
       "bollo-auto.html": 45,
       "bollo-sono-esente.html": 18,
       "diesel-euro5.html": 34,
       "diesel-euro5-posso-circolare.html": 4,
       "manovra-2027.html": 49,
       "manovra-irpef.html": 18,
-      "manovra-famiglie.html": 22,
-      "manovra-pensioni.html": 25,
+      "manovra-famiglie.html": 23,
+      "manovra-pensioni.html": 27,
       "manovra-carta-sanitaria.html": 15,
-      "bussola-completa.html": 131,
+      "bussola-completa.html": 135,
       "analisi-dl-190-2026.html": 32
     },
-    "fonti": 154,
-    "fonti_ufficiali": 147,
-    "affermazioni_senza_fonte_collegata": 17
+    "fonti": 164,
+    "fonti_ufficiali": 157,
+    "affermazioni_senza_fonte_collegata": 21
   },
   "controllo_estrazione": {
     "index.html": {
-      "badge": 13,
+      "badge": 18,
       "esempio": 5,
       "intestazione": 0,
-      "affermazioni": 8
+      "affermazioni": 13
     },
     "diritti.html": {
       "badge": 27,
@@ -96,10 +96,10 @@
       "affermazioni": 6
     },
     "decreto.html": {
-      "badge": 17,
+      "badge": 25,
       "esempio": 0,
-      "intestazione": 3,
-      "affermazioni": 27
+      "intestazione": 4,
+      "affermazioni": 41
     },
     "esempio.html": {
       "badge": 11,
@@ -108,10 +108,10 @@
       "affermazioni": 20
     },
     "stato.html": {
-      "badge": 34,
+      "badge": 44,
       "esempio": 0,
       "intestazione": 4,
-      "affermazioni": 54
+      "affermazioni": 65
     },
     "bollo-auto.html": {
       "badge": 34,
@@ -150,16 +150,16 @@
       "affermazioni": 18
     },
     "manovra-famiglie.html": {
-      "badge": 22,
+      "badge": 23,
       "esempio": 0,
       "intestazione": 0,
-      "affermazioni": 22
+      "affermazioni": 23
     },
     "manovra-pensioni.html": {
-      "badge": 19,
+      "badge": 21,
       "esempio": 0,
       "intestazione": 0,
-      "affermazioni": 25
+      "affermazioni": 27
     },
     "manovra-carta-sanitaria.html": {
       "badge": 15,
@@ -180,10 +180,10 @@
       "affermazioni": 0
     },
     "bussola-completa.html": {
-      "badge": 110,
+      "badge": 114,
       "esempio": 4,
       "intestazione": 8,
-      "affermazioni": 131
+      "affermazioni": 135
     },
     "analisi-dl-190-2026.html": {
       "badge": 19,
