@@ -1,7 +1,7 @@
 # Bilancia Civica · Bussola Diritti
 ### Riunione, manifestazione e sciopero: cosa dice la legge, cosa è punibile, cosa sta cambiando
 
-> **Aggiornato al 3/11/2026, ore 20:46 (ora di Roma)**, dopo una verifica dei fatti sulle fonti primarie (correzioni in [CORREZIONI.md](../CORREZIONI.md)). Aggiornamenti successivi del 5/12/2026 (ore 18:45) e del 15/12/2026 (ore 22:20): iter di conversione del D.L. 190/2026 (§5.1 e tabella dei punti aperti, n. 2), Corte costituzionale sull'art. 583-quater c.p. (§5) e scioperi del periodo (§6.3). Il testo dei §§ 4, 5 e 6 descrive il decreto in vigore dal 23/10/2026, non le modifiche approvate in Commissione il 2/12/2026 e il 9/12/2026 e dalla Camera il 10/12/2026, che non sono in vigore fino alla legge di conversione (art. 15, c. 5, L. 400/1988).
+> **Aggiornato al 3/11/2026, ore 20:46 (ora di Roma)**, dopo una verifica dei fatti sulle fonti primarie (correzioni in [CORREZIONI.md](../CORREZIONI.md)). Aggiornamenti successivi del 5/12/2026 (ore 18:45) e del 15/12/2026 (ore 22:30): iter di conversione del D.L. 190/2026 (§5.1 e tabella dei punti aperti, n. 2), Corte costituzionale sull'art. 583-quater c.p. (§5) e scioperi del periodo (§6.3). Il testo dei §§ 4, 5 e 6 descrive il decreto in vigore dal 23/10/2026, non le modifiche approvate in Commissione il 2/12/2026 e il 9/12/2026 e dalla Camera il 10/12/2026, che non sono in vigore fino alla legge di conversione (art. 15, c. 5, L. 400/1988).
 > Ultima verifica in Gazzetta Ufficiale: Serie Generale **n. 246 del 22/10/2026**, che contiene il **D.L. 22 ottobre 2026, n. 190** (il nuovo decreto sicurezza, in vigore dal 23/10/2026; vedi §5).
 > Etichette allineate alla metodologia v0.2 di Bilancia Civica (quattro etichette ufficiali).
 

@@ -40,7 +40,7 @@ OUT = ROOT / "_site"
 REPO_URL = "https://github.com/BilanciaCivica/bilancia-civica"
 # Data mostrata nel piè di pagina («Testi aggiornati al …»). Va aggiornata a mano
 # ogni volta che si modificano i contenuti, insieme alle date nelle singole pagine.
-AGGIORNATO = "15/12/2026, ore 22:20 (ora di Roma)"
+AGGIORNATO = "15/12/2026, ore 22:30 (ora di Roma)"
 
 # Pagine: (file di uscita, sorgente, voce di menu principale o None, gruppo)
 PAGINE = [
@@ -219,7 +219,7 @@ NOVITA = [
               "[DA VERIFICARE] Esito delle votazioni del 15/12/2026 e quali proposte saranno approvate. Verifica: [bollettini della V Commissione](https://www.camera.it/leg19/1105?id_tipografico=05&shadow_organo_parlamentare=3505).",
      "link": [("Annunci e testo del disegno di legge (AC 3174-bis)", "manovra-2027.html")]},
     {"data": "15/12/2026", "titolo": "Aiuti all'autotrasporto: approvato dal Senato, ora alla Camera",
-     "novita": "**Cosa cambia:** il Senato ha modificato il decreto-legge n. 193/2026. Per esempio: un contributo a fondo perduto alle imprese agricole pari al 20% dei costi del carburante dal 1° giugno al 15 ottobre 2026, nel limite di 10 milioni di euro per il 2027; per la pesca e l'acquacoltura, il contributo passa da «fino al 10%» a «fino al 20%» della spesa e il limite da 10 a 12 milioni di euro. "
+     "novita": "**Cosa cambia:** per ora nulla. Il Senato ha approvato modifiche al decreto-legge n. 193/2026, che diventano efficaci solo con la legge di conversione. Per esempio: un contributo a fondo perduto alle imprese agricole pari al 20% dei costi del carburante dal 1° giugno al 15 ottobre 2026, nel limite di 10 milioni di euro per il 2027; per la pesca e l'acquacoltura, il contributo passa da «fino al 10%» a «fino al 20%» della spesa e il limite da 10 a 12 milioni di euro. "
                f"Sono modifiche non in vigore fino alla legge di conversione ([testo AC 3212, allegato]({TESTO_3212}); "
                "[art. 15, c. 5, L. 400/1988](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1988-08-23;400~art15)). [FATTO · Alta]",
      "stato": "**A che punto è:** il Senato ha approvato il disegno di legge di conversione (AS 2074) con modificazioni il 10/12/2026 (80 favorevoli, 59 contrari). Alla Camera (AC 3212) le Commissioni riunite IX e XIII hanno riferito favorevolmente l'11/12/2026; il 14/12/2026 c'è stata la discussione generale e il 15/12/2026 sono stati respinti gli emendamenti; il voto finale non risulta ancora. Il decreto va convertito entro il **22/12/2026** "
