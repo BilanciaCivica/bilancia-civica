@@ -40,7 +40,7 @@ OUT = ROOT / "_site"
 REPO_URL = "https://github.com/BilanciaCivica/bilancia-civica"
 # Data mostrata nel piè di pagina («Testi aggiornati al …»). Va aggiornata a mano
 # ogni volta che si modificano i contenuti, insieme alle date nelle singole pagine.
-AGGIORNATO = "05/12/2026, ore 18:45 (ora di Roma)"
+AGGIORNATO = "15/12/2026, ore 22:20 (ora di Roma)"
 
 # Pagine: (file di uscita, sorgente, voce di menu principale o None, gruppo)
 PAGINE = [
@@ -180,87 +180,90 @@ TESTO_3159A = ("https://documenti.camera.it/apps/commonServices/getDocumento.ash
 BOLL_II_0212 = ("https://documenti.camera.it/leg19/resoconti/commissioni/bollettini/pdf/2026/12/02/leg.19.bol0774.data20261202.com02.pdf")
 BOLL_V_0312 = ("https://documenti.camera.it/leg19/resoconti/commissioni/bollettini/pdf/2026/12/03/leg.19.bol0775.data20261203.com05.pdf")
 SEDUTA_757 = "https://www.camera.it/leg19/410?idSeduta=0757&tipo=sommario"
+SEDUTA_758 = "https://www.camera.it/leg19/410?idSeduta=0758&tipo=sommario"
+SEDUTA_759 = "https://www.camera.it/leg19/410?idSeduta=0759&tipo=sommario"
+SEDUTA_761 = "https://www.camera.it/leg19/410?idSeduta=0761&tipo=sommario"
+SEDUTA_762 = "https://www.camera.it/leg19/410?idSeduta=0762&tipo=sommario"
+SCHEDA_3212 = "https://www.camera.it/leg19/126?idDocumento=3212&leg=19"
+TESTO_3159AR = ("https://documenti.camera.it/apps/commonServices/getDocumento.ashx?sezione=lavori&tipoDoc=testo_pdl&idlegislatura=19&codice=leg.19.pdl.camera.3159_AR.19PDL0227000")
+TESTO_3212 = ("https://documenti.camera.it/apps/commonServices/getDocumento.ashx?sezione=lavori&tipoDoc=testo_pdl&idlegislatura=19&codice=leg.19.pdl.camera.3212.19PDL0227190")
+BOLL_II_0912 = ("https://documenti.camera.it/leg19/resoconti/commissioni/bollettini/pdf/2026/12/09/leg.19.bol0776.data20261209.com02.pdf")
+BOLL_V_0912 = ("https://documenti.camera.it/leg19/resoconti/commissioni/bollettini/pdf/2026/12/09/leg.19.bol0776.data20261209.com05.pdf")
+BOLL_V_1012 = ("https://documenti.camera.it/leg19/resoconti/commissioni/bollettini/pdf/2026/12/10/leg.19.bol0777.data20261210.com05.pdf")
+DATI_SENATO = "https://dati.senato.it/sparql"
+CALENDARIO_ASSEMBLEA_45_VIGENTE = ("https://documenti.camera.it/apps/commonServices/getDocumento.ashx?sezione=documenti&tipoDoc=lavori_calendario&idLegislatura=19&tipo=pdf&file=calendario.45.Vigente")
+CONVOCAZIONE_V = "https://www.camera.it/leg19/1099?shadow_organo_parlamentare=3505"
 SCHEDA_S2074 = "https://www.senato.it/leggi-e-documenti/disegni-di-legge/scheda-ddl?did=60553"
 CALENDARIO_ASSEMBLEA_45 = ("https://documenti.camera.it/apps/commonServices/getDocumento.ashx?file=calendario.45.Principale&idLegislatura=19&sezione=documenti&tipo=pdf&tipoDoc=lavori_calendario")
 # Al massimo 3 schede, dalla più recente o nell'ordine scelto dalla redazione.
 NOVITA = [
-    {"data": "05/12/2026", "titolo": "Decreto sicurezza: modifiche approvate in Commissione",
-     "novita": "**Cosa cambia:** il 2/12/2026 la Commissione Giustizia della Camera ha approvato emendamenti al disegno di legge di conversione del D.L. 190/2026 (AC 3159-A). "
-               "Per esempio: nel nuovo art. 420-bis c.p. la pena massima passerebbe da 5 a 7 anni; al posto del nuovo art. 635.1 (gruppo organizzato di almeno cinque persone) un nuovo comma dell'art. 635 c.p. punirebbe il danneggiamento commesso da tre o più persone con la reclusione da 1 a 4 anni e la multa fino a 9.000 €; "
-               "un nuovo art. 7-bis consentirebbe l'account autonomo sui social network dai 15 anni (dai 13 con un account collegato a un genitore). "
-               "Sono modifiche proposte: entrerebbero in vigore solo con la legge di conversione; fino ad allora il decreto resta in vigore nel testo del 22/10/2026 "
-               f"([testo AC 3159-A]({TESTO_3159A}); [bollettino della II Commissione del 2/12/2026, pp. 56-60]({BOLL_II_0212}); "
+    {"data": "15/12/2026", "titolo": "Decreto sicurezza: approvato dalla Camera, ora al Senato",
+     "novita": "**Cosa cambia:** il decreto in vigore dal 23/10/2026 non cambia finché non c'è la legge di conversione. La Camera ha approvato il disegno di legge di conversione (AC 3159-A/R) con le modifiche già approvate in Commissione il 2/12/2026 (per esempio la pena massima di 7 anni nel nuovo art. 420-bis c.p.) e con un nuovo testo dell'art. 7-bis: l'account autonomo sui social network dai 15 anni (dai 13 con un account collegato a un genitore) e, al c. 9, le disposizioni dell'articolo che «entrano in vigore e acquistano efficacia alle condizioni previste dalla direttiva (UE) 2015/1535», cioè la procedura di notifica alla Commissione europea. "
+               f"Sono modifiche non in vigore fino alla legge di conversione ([testo AC 3159-A/R]({TESTO_3159AR}); [bollettino della II Commissione del 9/12/2026, pp. 27-28]({BOLL_II_0912}); "
                "[art. 15, c. 5, L. 400/1988](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1988-08-23;400~art15)). [FATTO · Alta]",
-     "stato": "**A che punto è:** il 2/12/2026 la Commissione ha conferito ai relatori il mandato a riferire favorevolmente all'Assemblea e il 3/12/2026 la V Commissione ha espresso parere favorevole. "
-              "Il 4/12/2026 l'Aula ha svolto la discussione generale; su richiesta del Governo, per approfondimenti tecnici sulla copertura finanziaria di una disposizione introdotta in sede referente, il seguito è rinviato al 9/12/2026, e la questione di fiducia preannunciata non è stata posta il 4/12. "
-              "Il calendario prevede per il 9/12 le dichiarazioni di voto sulla preannunciata fiducia (ore 12) e la votazione (ore 13:45). Il decreto va convertito entro il **21/12/2026** "
-              f"([scheda AC 3159]({SCHEDA_3159}); [bollettino della II Commissione del 2/12/2026, p. 55]({BOLL_II_0212}); "
-              f"[bollettino della V Commissione del 3/12/2026, pp. 32-34]({BOLL_V_0312}); [resoconto sommario della seduta n. 757 del 4/12/2026]({SEDUTA_757}); "
-              f"[calendario dell'Assemblea, dicembre 2026]({CALENDARIO_ASSEMBLEA_45})). [FATTO · Alta] "
-              "[DA VERIFICARE] Gli orari sono stati fissati prima del rinvio del 4/12: poiché la fiducia non è stata ancora posta, possono cambiare (sulla fiducia si vota per appello nominale «non prima di ventiquattro ore, salvo diverso accordo fra i Gruppi», [art. 116, c. 3, Regolamento della Camera](https://www.camera.it/application/xmanager/projects/camera/file/conoscere_la_camera/regolamento_camera_25_settembre_2012.pdf)). Non risulta ancora se il Governo porrà la fiducia, né il testo finale o il calendario del Senato.",
+     "stato": "**A che punto è:** il 9/12/2026 l'Assemblea ha rinviato il testo in Commissione limitatamente all'art. 7-bis e il Governo ha posto la questione di fiducia; il 10/12/2026 la fiducia è stata approvata (178 favorevoli, 121 contrari, 3 astenuti) e il disegno di legge è stato approvato (138 favorevoli, 66 contrari). "
+              "L'11/12/2026 è stato trasmesso al Senato (AS 2118), assegnato alla 2ª Commissione (Giustizia). Il decreto va convertito entro il **21/12/2026** "
+              f"([scheda AC 3159]({SCHEDA_3159}); [resoconto sommario della seduta n. 758]({SEDUTA_758}); [resoconto sommario della seduta n. 759]({SEDUTA_759}); [dati aperti del Senato]({DATI_SENATO})). [FATTO · Alta] "
+              f"[DA VERIFICARE] Esito dell'esame del Senato e calendario dell'Aula prima del 21/12/2026; da quale data l'art. 7-bis produrrà effetti, perché il c. 9 lo subordina alla procedura di notifica. Verifica: [scheda AC 3159]({SCHEDA_3159}) e [dati aperti del Senato]({DATI_SENATO}).",
      "link": [("Decreto sicurezza: modifiche e stato", "decreto.html#modifiche-approvate-in-commissione-il-2-dicembre"), ("Stato degli atti", "stato.html#decreto-sicurezza--dl-22-ottobre-2026-n-190")]},
-    {"data": "05/12/2026", "titolo": "Manovra 2027: iniziate le votazioni in V Commissione",
-     "novita": "**Cosa cambia:** per ora nulla nel testo. Il 3/12/2026 la V Commissione (Bilancio) della Camera ha iniziato a votare le proposte emendative all'AC 3174-bis: fino all'art. 22 sono state respinte, ritirate o accantonate; nessun emendamento è stato approvato. "
+    {"data": "15/12/2026", "titolo": "Manovra 2027: nuove proposte del Governo, votazioni in V Commissione",
+     "novita": "**Cosa cambia:** per ora nulla nel testo. Il 9/12/2026 la V Commissione (Bilancio) della Camera ha proseguito le votazioni sulle proposte emendative all'AC 3174-bis: nei bollettini fino al 10/12/2026 non risulta approvato alcun emendamento. "
+               "Il 10/12/2026 il Governo ha presentato nuove proposte, tra cui la 37.43 (sopprime il c. 1 dell'art. 37, sui crediti d'imposta del superbonus) e la 12.30 (60 milioni di euro per il 2027 per intelligenza artificiale e cybersicurezza nelle piccole e medie imprese): sono proposte, non approvate. "
                "Le misure su IRPEF, famiglie, pensioni, carta sanitaria e bollo restano quelle del testo presentato: è una proposta, non ancora legge "
-               f"([bollettino della V Commissione del 3/12/2026, pp. 5-34]({BOLL_V_0312}); [scheda AC 3174-bis]({SCHEDA_3174BIS})). [FATTO · Alta]",
-     "stato": "**A che punto è:** il 3/12/2026 il Governo ha depositato 20 proposte emendative proprie (tra cui la 51.11 sull'APE sociale) e il sottosegretario Freni ha risposto ai quesiti sugli artt. 18, 20 e 58; il seguito dell'esame è rinviato e il termine per i subemendamenti a 14 di quelle proposte è fissato al 7/12/2026 alle ore 16. "
-              f"La [scheda AC 3174-bis]({SCHEDA_3174BIS}), verificata il 5/12/2026 (ore 18:45, ora di Roma), resta «in corso di esame in Commissione»: non risulta il mandato al relatore. "
-              "Il calendario dell'Aula prevede l'esame a partire dal **18/12/2026**; la legge va approvata entro il **31/12/2026** "
-              f"([convocazione della V Commissione del 7/12/2026](https://www.camera.it/leg19/1099?shadow_organo_parlamentare=3505); [calendario dell'Assemblea, dicembre 2026]({CALENDARIO_ASSEMBLEA_45}); "
+               f"([bollettino della V Commissione del 9/12/2026]({BOLL_V_0912}); [bollettino del 10/12/2026, pp. 34-44]({BOLL_V_1012}); [scheda AC 3174-bis]({SCHEDA_3174BIS})). [FATTO · Alta]",
+     "stato": "**A che punto è:** la V Commissione era convocata il 15/12/2026 alle ore 12 e alle 19, con votazioni previste; l'esito non è ancora nei bollettini, il più recente dei quali è del 10/12/2026. "
+              "Il calendario vigente dell'Aula prevede l'esame a partire dal **18/12/2026**; la legge va approvata entro il **31/12/2026** "
+              f"([convocazione della V Commissione, aggiornata alle ore 17 del 15/12/2026]({CONVOCAZIONE_V}); [calendario dell'Assemblea, vigente]({CALENDARIO_ASSEMBLEA_45_VIGENTE}); "
               "[art. 81, c. 5, Cost.](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:costituzione:1947-12-27~art81); "
-              "[art. 20, c. 2, L. 196/2009](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2009-12-31;196~art20)). [FATTO · Alta]",
+              "[art. 20, c. 2, L. 196/2009](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2009-12-31;196~art20)). [FATTO · Alta] "
+              "[DA VERIFICARE] Esito delle votazioni del 15/12/2026 e quali proposte saranno approvate. Verifica: [bollettini della V Commissione](https://www.camera.it/leg19/1105?id_tipografico=05&shadow_organo_parlamentare=3505).",
      "link": [("Annunci e testo del disegno di legge (AC 3174-bis)", "manovra-2027.html")]},
-    {"data": "20/11/2026", "titolo": "Diesel Euro 5: decreto convertito in legge",
-     "novita": "**Cosa cambia:** slitta al 1° ottobre 2027 l'obbligo, per Piemonte, Lombardia, Veneto ed Emilia-Romagna, "
-               "di inserire nei piani per la qualità dell'aria il blocco strutturale dei diesel Euro 5, salvo misure "
-               "compensative ([art. 1 D.L. 167/2026](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2026-09-28;167~art1)). [FATTO · Alta]",
-     "stato": "**A che punto è:** il decreto è stato convertito, senza modificazioni, dalla [legge 19 novembre 2026, n. 210](https://www.gazzettaufficiale.it/eli/id/2026/11/20/26G00232/SG) "
-              "(GU n. 271 del 20/11/2026; in vigore dal 21/11/2026). La Camera ha approvato l'AC 3119 il 10/11/2026; "
-              "il Senato ha approvato in via definitiva l'AS 2091 il 17/11/2026 "
-              f"([scheda della Camera]({SCHEDA_3119}); [dati aperti del Senato](https://dati.senato.it/sparql); "
-              "[testo coordinato](https://www.gazzettaufficiale.it/eli/id/2026/11/20/26A06181/SG)). [FATTO · Alta]",
-     "link": [("Cosa cambia per i diesel Euro 5", "diesel-euro5.html"),
-              ("Bussola: la mia auto può circolare?", "diesel-euro5-posso-circolare.html")]},
+    {"data": "15/12/2026", "titolo": "Aiuti all'autotrasporto: approvato dal Senato, ora alla Camera",
+     "novita": "**Cosa cambia:** il Senato ha modificato il decreto-legge n. 193/2026. Per esempio: un contributo a fondo perduto alle imprese agricole pari al 20% dei costi del carburante dal 1° giugno al 15 ottobre 2026, nel limite di 10 milioni di euro per il 2027; per la pesca e l'acquacoltura, il contributo passa da «fino al 10%» a «fino al 20%» della spesa e il limite da 10 a 12 milioni di euro. "
+               f"Sono modifiche non in vigore fino alla legge di conversione ([testo AC 3212, allegato]({TESTO_3212}); "
+               "[art. 15, c. 5, L. 400/1988](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1988-08-23;400~art15)). [FATTO · Alta]",
+     "stato": "**A che punto è:** il Senato ha approvato il disegno di legge di conversione (AS 2074) con modificazioni il 10/12/2026 (80 favorevoli, 59 contrari). Alla Camera (AC 3212) le Commissioni riunite IX e XIII hanno riferito favorevolmente l'11/12/2026; il 14/12/2026 c'è stata la discussione generale e il 15/12/2026 sono stati respinti gli emendamenti; il voto finale non risulta ancora. Il decreto va convertito entro il **22/12/2026** "
+              f"([scheda AC 3212]({SCHEDA_3212}); [resoconto sommario della seduta n. 762]({SEDUTA_762}); [dati aperti del Senato]({DATI_SENATO})). [FATTO · Alta] "
+              f"[DA VERIFICARE] Voto finale della Camera e pubblicazione della legge di conversione in Gazzetta Ufficiale. Verifica: [scheda AC 3212]({SCHEDA_3212}).",
+     "link": [("Stato degli atti: aiuti all'autotrasporto", "stato.html#aiuti-allautotrasporto--credito-dimposta-gasolio-2026")]},
 ]
 
 # Griglia «Tutti i temi»: ordine fisso (decreto sicurezza per primo). «aggiornato»
 # è la data dell'ultima modifica della pagina del tema: va aggiornata a mano.
 TEMI_HOME = [
     ("⚖️", "Decreto sicurezza (D.L. 190/2026)", "Le misure punto per punto, lo stato della conversione e i punti aperti.",
-     "decreto.html", "05/12/2026"),
+     "decreto.html", "15/12/2026"),
     ("📣", "Manifestazioni e cortei", "Cosa è consentito, cosa è punibile e cosa cambia per chi va a un corteo.",
      "corteo.html", "27/10/2026"),
     ("✊", "Sciopero", "Preavviso, servizi pubblici essenziali, settore privato, precettazione e autotrasporto.",
-     "sciopero.html", "24/10/2026"),
+     "sciopero.html", "15/12/2026"),
     ("🚗", "Bollo auto 2027", "Chi può essere esente secondo il D.L. 162/2026, convertito dalla L. 209/2026: requisiti, più veicoli e punti aperti.",
      "bollo-auto.html", "16/11/2026"),
     ("⛽", "Diesel Euro 5", "Il rinvio al 2027 dell'obbligo di inserire il blocco nei piani regionali, Regione per Regione.",
      "diesel-euro5.html", "20/11/2026"),
     ("💶", "Manovra 2027", "Le misure del disegno di legge di bilancio, con schede su IRPEF, famiglie, pensioni e carta sanitaria: non ancora legge.",
-     "manovra-2027.html", "05/12/2026"),
+     "manovra-2027.html", "15/12/2026"),
     ("📍", "Presidi", "Preavviso al questore, prescrizioni e sanzioni, passo per passo.",
      "presidio.html", "25/10/2026"),
     ("📘", "Diritti e regole", "Riunione, manifestazione e sciopero: cosa è protetto e cosa è punibile.",
      "diritti.html", "25/10/2026"),
     ("🧭", "Bussola Diritti (testo completo)", "Tutte le norme, le domande frequenti e le fonti su riunione, manifestazione e sciopero.",
-     "bussola-completa.html", "05/12/2026"),
+     "bussola-completa.html", "15/12/2026"),
     ("🔍", "Analisi del decreto sicurezza", "Analisi tecnica, articolo per articolo, del D.L. 190/2026.",
-     "analisi-dl-190-2026.html", "05/12/2026"),
+     "analisi-dl-190-2026.html", "15/12/2026"),
 ]
 
 # «A che punto sono le leggi»: prossime scadenze, in ordine di data (dalla pagina Stato degli atti).
 SCADENZE = [
-    "**9 dicembre 2026** · Decreto sicurezza (AC 3159): il calendario dell'Aula della Camera prevede, alle 12, le dichiarazioni di voto sulla preannunciata questione di fiducia e, alle 13:45, la votazione per appello nominale; il 4/12/2026 la fiducia non è stata posta "
-    f"([calendario dell'Assemblea, dicembre 2026]({CALENDARIO_ASSEMBLEA_45}); [resoconto sommario della seduta n. 757]({SEDUTA_757})). [FATTO · Alta] "
-    "[DA VERIFICARE] Gli orari sono stati fissati prima del rinvio del 4/12: poiché la fiducia non è stata ancora posta, possono cambiare (sulla fiducia si vota per appello nominale «non prima di ventiquattro ore, salvo diverso accordo fra i Gruppi», [art. 116, c. 3, Regolamento della Camera](https://www.camera.it/application/xmanager/projects/camera/file/conoscere_la_camera/regolamento_camera_25_settembre_2012.pdf)).",
-    "**18 dicembre 2026** · Manovra 2027: il calendario dell'Aula della Camera prevede l'inizio dell'esame dell'AC 3174-bis "
-    f"([calendario dell'Assemblea, dicembre 2026]({CALENDARIO_ASSEMBLEA_45})). [FATTO · Alta]",
+    "**18 dicembre 2026** · Manovra 2027: il calendario vigente dell'Aula della Camera prevede l'inizio dell'esame dell'AC 3174-bis; la V Commissione, ancora in sede referente, era convocata il 15/12/2026 con votazioni previste "
+    f"([calendario dell'Assemblea, vigente]({CALENDARIO_ASSEMBLEA_45_VIGENTE}); [convocazione della V Commissione]({CONVOCAZIONE_V})). [FATTO · Alta]",
     "**21 dicembre 2026** · Decreto sicurezza (D.L. 190/2026): termine per la conversione in legge, altrimenti il "
-    "decreto perde efficacia dall'inizio ([Gazzetta Ufficiale](https://www.gazzettaufficiale.it/eli/id/2026/10/22/26G00214/SG); "
+    "decreto perde efficacia dall'inizio; il testo approvato dalla Camera il 10/12/2026 (AC 3159-A/R) è all'esame del Senato (AS 2118) "
+    f"([Gazzetta Ufficiale](https://www.gazzettaufficiale.it/eli/id/2026/10/22/26G00214/SG); [dati aperti del Senato]({DATI_SENATO}); "
     "[art. 77 Cost.](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:costituzione:1947-12-27~art77)). [FATTO · Alta]",
-    "**22 dicembre 2026** · Aiuti all'autotrasporto (D.L. 193/2026): termine per la conversione in legge; il disegno di legge (AS 2074) è in esame alla 8ª Commissione del Senato "
-    f"([scheda AS 2074]({SCHEDA_S2074}); [Gazzetta Ufficiale](https://www.gazzettaufficiale.it/eli/id/2026/10/23/26G00216/SG); "
-    "[art. 77 Cost.](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:costituzione:1947-12-27~art77)). [FATTO · Alta]",
+    "**22 dicembre 2026** · Aiuti all'autotrasporto (D.L. 193/2026): termine per la conversione in legge; il Senato ha approvato il disegno di legge (AS 2074) con modificazioni il 10/12/2026 e alla Camera (AC 3212) non risulta ancora il voto finale "
+    f"([scheda AC 3212]({SCHEDA_3212}); [Gazzetta Ufficiale](https://www.gazzettaufficiale.it/eli/id/2026/10/23/26G00216/SG); "
+    f"[art. 77 Cost.](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:costituzione:1947-12-27~art77)). [FATTO · Alta] [DA VERIFICARE] Voto finale della Camera e pubblicazione in Gazzetta Ufficiale. Verifica: [scheda AC 3212]({SCHEDA_3212}).",
     "**31 dicembre 2026** · Manovra 2027: finisce l'anno finanziario; se la legge di bilancio per il 2027 non è "
     "approvata entro questa data, serve una legge che autorizzi l'«esercizio provvisorio», per non più di quattro "
     "mesi in tutto ([art. 81, cc. 4 e 5, Cost.](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:costituzione:1947-12-27~art81); "

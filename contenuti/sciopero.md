@@ -44,6 +44,8 @@ descrizione: Sciopero: quando è in regola. Lista di controllo per i servizi pub
 
 ## Calendari degli scioperi
 
+[FATTO · Alta] Nel prospetto del MIT aggiornato al 15/12/2026 lo sciopero generale del 4/12/2026 (CUB, ADL Varese, SGB, SBM, SGC, SI-COBAS) risulta nello stato «Effettuato»; il prospetto non riporta le adesioni ([prospetto MIT, scioperi del 1–15/12/2026](https://scioperi.mit.gov.it/scioperi?stato=2&dataInizio=2026-12-01&dataFine=2026-12-15&per_page=100&sort=dataInizio&direction=asc); [scheda della Commissione di garanzia](https://cgsse.it/calendario-scioperi/dettaglio-sciopero/381488)). [DA VERIFICARE] Adesioni e servizi sospesi. Verifica: [prospetto MIT](https://scioperi.mit.gov.it/mit2/public/scioperi) e [interventi preventivi della Commissione di garanzia](https://www.cgsse.it/attivita/interventi-preventivi).
+
 [Prospetto del Ministero delle infrastrutture e dei trasporti (MIT)](https://scioperi.mit.gov.it/mit2/public/scioperi) · [Calendario della Commissione di garanzia](https://www.cgsse.it/calendario-scioperi)
 
 ::: dettagli Fonti ufficiali
