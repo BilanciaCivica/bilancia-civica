@@ -1,6 +1,6 @@
 {
   "versione_schema": "1.0.3",
-  "generato_il": "2026-12-05T18:45:00+01:00",
+  "generato_il": "2026-12-15T22:30:00+01:00",
   "licenza": {
     "testi": "CC BY-SA 4.0",
     "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.it",
@@ -8,7 +8,7 @@
     "esclusioni": "Sono esclusi dalla licenza i testi degli atti ufficiali, non protetti dal diritto d'autore (art. 5 L. 633/1941), e le citazioni di terzi, che restano dei rispettivi autori (art. 70 L. 633/1941)."
   },
   "avvertenza": "Contenuti informativi, non consulenza legale. Le fonti ufficiali restano il riferimento; per un caso concreto è opportuno rivolgersi a un avvocato, a un sindacato, a un patronato o a un'associazione di tutela dei diritti.",
-  "totale": 164,
+  "totale": 183,
   "fonti": [
     {
       "url": "https://cgsse.it/calendario-scioperi/dettaglio-sciopero/381488",
@@ -17,7 +17,8 @@
       "ufficiale": true,
       "dominio": "cgsse.it",
       "affermazioni": [
-        "bussola-completa-73e31ed616"
+        "bussola-completa-e195c28f2e",
+        "sciopero-77ccd44196"
       ]
     },
     {
@@ -28,18 +29,27 @@
       "dominio": "dati.senato.it",
       "affermazioni": [
         "bollo-auto-1a0ef7daf8",
+        "decreto-8d649e79e1",
         "diesel-euro5-fc49beba53",
-        "home-f55b20c310",
+        "home-000c1e06d6",
+        "home-124c67b5d5",
+        "home-21c8c2c897",
+        "home-c7bdac3ed0",
         "stato-0dd13a774f",
+        "stato-326b264c69",
         "stato-39125299fa",
         "stato-39af3ba53d",
         "stato-4207b7f2da",
         "stato-69518f77a5",
+        "stato-79ddf82010",
         "stato-80afa896b9",
         "stato-85b153896e",
         "stato-9b28107a03",
         "stato-9da23916cc",
+        "stato-acedf350bd",
+        "stato-c3a8ab4a8c",
         "stato-e4345086f4",
+        "stato-e6b40f71b1",
         "stato-ff2861db7f"
       ]
     },
@@ -71,36 +81,18 @@
     },
     {
       "url": "https://documenti.camera.it/apps/commonServices/getDocumento.ashx?file=calendario.45.Principale&idLegislatura=19&sezione=documenti&tipo=pdf&tipoDoc=lavori_calendario",
-      "titolo": "calendario dei lavori dell'Assemblea per dicembre 2026",
-      "altri_titoli": [
-        "calendario dell'Assemblea",
-        "calendario dell'Assemblea n. 45",
-        "calendario dell'Assemblea per dicembre 2026",
-        "calendario dell'Assemblea, dicembre 2026"
-      ],
+      "titolo": "calendario dell'Assemblea n. 45",
+      "altri_titoli": [],
       "ufficiale": true,
       "dominio": "documenti.camera.it",
       "affermazioni": [
-        "decreto-01d62e0bec",
-        "home-c0bd26709c",
-        "home-d58f016100",
-        "home-d5ab298bd9",
-        "home-f92d2bf01c",
         "manovra-2027-0672e2d2ee",
-        "manovra-2027-0809175f63",
+        "manovra-2027-4ab3e6b394",
         "manovra-2027-5d3f1d2dd7",
         "manovra-2027-63d2b9f420",
+        "manovra-2027-77e4474313",
         "manovra-2027-8d0acd48d8",
-        "manovra-2027-c98caf8904",
-        "manovra-2027-d82f26d5b3",
-        "manovra-2027-ddc7cd0026",
-        "stato-223d053afc",
-        "stato-406d2a68e9",
-        "stato-79314f97a8",
-        "stato-81dc29672a",
-        "stato-8d0acd48d8",
-        "stato-b965b00807",
-        "stato-d0ac32e760"
+        "manovra-2027-d82f26d5b3"
       ]
     },
     {
@@ -135,6 +127,31 @@
       ]
     },
     {
+      "url": "https://documenti.camera.it/apps/commonServices/getDocumento.ashx?sezione=documenti&tipoDoc=lavori_calendario&idLegislatura=19&tipo=pdf&file=calendario.45.Vigente",
+      "titolo": "calendario dei lavori dell'Assemblea per dicembre 2026",
+      "altri_titoli": [
+        "calendario dell'Assemblea n. 45, vigente",
+        "calendario dell'Assemblea per dicembre 2026",
+        "calendario dell'Assemblea, vigente"
+      ],
+      "ufficiale": true,
+      "dominio": "documenti.camera.it",
+      "affermazioni": [
+        "decreto-69ab69e135",
+        "home-27d1d3ef98",
+        "home-8866527366",
+        "manovra-2027-767b32b5a6",
+        "manovra-2027-84640ebd2e",
+        "stato-237578dc85",
+        "stato-406d2a68e9",
+        "stato-6032ff2c0d",
+        "stato-77e4474313",
+        "stato-79314f97a8",
+        "stato-8d0acd48d8",
+        "stato-bc018af0b3"
+      ]
+    },
+    {
       "url": "https://documenti.camera.it/apps/commonServices/getDocumento.ashx?sezione=lavori&tipoDoc=testo_pdl&idlegislatura=19&codice=leg.19.pdl.camera.3159_A.19PDL0222310",
       "titolo": "AC 3159-A",
       "altri_titoli": [
@@ -143,16 +160,36 @@
       "ufficiale": true,
       "dominio": "documenti.camera.it",
       "affermazioni": [
-        "bussola-completa-b642b78d31",
+        "bussola-completa-3bdd24a243",
+        "decreto-279e8b7af8",
         "decreto-3bbbd9ddf7",
         "decreto-5460b7e64f",
-        "decreto-91c34834f4",
         "decreto-98c221ad2e",
         "decreto-acff3106fd",
-        "decreto-add0e3e977",
+        "decreto-c4a182f5e6",
         "decreto-d8bca9921c",
         "decreto-e197252cb5",
-        "home-4d00222eb2"
+        "stato-0a0f33f258"
+      ]
+    },
+    {
+      "url": "https://documenti.camera.it/apps/commonServices/getDocumento.ashx?sezione=lavori&tipoDoc=testo_pdl&idlegislatura=19&codice=leg.19.pdl.camera.3159_AR.19PDL0227000",
+      "titolo": "AC 3159-A/R",
+      "altri_titoli": [
+        "parere della I Commissione nel testo AC 3159-A/R",
+        "testo AC 3159-A/R"
+      ],
+      "ufficiale": true,
+      "dominio": "documenti.camera.it",
+      "affermazioni": [
+        "bussola-completa-3bdd24a243",
+        "decreto-279e8b7af8",
+        "decreto-47a1d0668a",
+        "decreto-99a69f9d2f",
+        "decreto-b62151b7e1",
+        "home-acb777109d",
+        "stato-0a0f33f258",
+        "stato-2a5bb18e42"
       ]
     },
     {
@@ -280,6 +317,20 @@
       ]
     },
     {
+      "url": "https://documenti.camera.it/apps/commonServices/getDocumento.ashx?sezione=lavori&tipoDoc=testo_pdl&idlegislatura=19&codice=leg.19.pdl.camera.3212.19PDL0227190",
+      "titolo": "testo AC 3212, allegato",
+      "altri_titoli": [
+        "testo AC 3212-A"
+      ],
+      "ufficiale": true,
+      "dominio": "documenti.camera.it",
+      "affermazioni": [
+        "home-abf83d1634",
+        "stato-b9682c25f1",
+        "stato-bc018af0b3"
+      ]
+    },
+    {
       "url": "https://documenti.camera.it/leg19/dossier/Pdf/ID0016vol1.pdf",
       "titolo": "dossier",
       "altri_titoli": [
@@ -393,17 +444,19 @@
       "dominio": "documenti.camera.it",
       "affermazioni": [
         "manovra-2027-0672e2d2ee",
+        "manovra-2027-4ab3e6b394",
         "manovra-2027-5d3f1d2dd7",
         "manovra-2027-63d2b9f420",
+        "manovra-2027-767b32b5a6",
+        "manovra-2027-77e4474313",
         "manovra-2027-8d0acd48d8",
-        "manovra-2027-c98caf8904",
         "manovra-2027-d82f26d5b3",
-        "manovra-2027-ddc7cd0026",
+        "stato-237578dc85",
         "stato-406d2a68e9",
         "stato-5feba8f9c3",
+        "stato-77e4474313",
         "stato-79314f97a8",
-        "stato-8d0acd48d8",
-        "stato-d0ac32e760"
+        "stato-8d0acd48d8"
       ]
     },
     {
@@ -414,17 +467,19 @@
       "dominio": "documenti.camera.it",
       "affermazioni": [
         "manovra-2027-0672e2d2ee",
+        "manovra-2027-4ab3e6b394",
         "manovra-2027-5d3f1d2dd7",
         "manovra-2027-63d2b9f420",
+        "manovra-2027-767b32b5a6",
+        "manovra-2027-77e4474313",
         "manovra-2027-8d0acd48d8",
-        "manovra-2027-c98caf8904",
         "manovra-2027-d82f26d5b3",
-        "manovra-2027-ddc7cd0026",
+        "stato-237578dc85",
         "stato-406d2a68e9",
         "stato-5feba8f9c3",
+        "stato-77e4474313",
         "stato-79314f97a8",
-        "stato-8d0acd48d8",
-        "stato-d0ac32e760"
+        "stato-8d0acd48d8"
       ]
     },
     {
@@ -432,25 +487,19 @@
       "titolo": "allegato 1 del bollettino della II Commissione del 2 dicembre 2026, pp. 56-60",
       "altri_titoli": [
         "bollettino del 2 dicembre 2026",
-        "bollettino della Camera del 2 dicembre 2026, pagg. 30-60",
-        "bollettino della II Commissione del 2 dicembre 2026",
-        "bollettino della II Commissione del 2 dicembre 2026, p. 55",
-        "bollettino della II Commissione del 2 dicembre 2026, pp. 56-60"
+        "bollettino della Camera del 2 dicembre 2026, pagg. 30-60"
       ],
       "ufficiale": true,
       "dominio": "documenti.camera.it",
       "affermazioni": [
-        "bussola-completa-b642b78d31",
-        "decreto-01d62e0bec",
+        "bussola-completa-3bdd24a243",
         "decreto-3bbbd9ddf7",
         "decreto-5460b7e64f",
         "decreto-98c221ad2e",
         "decreto-acff3106fd",
-        "decreto-add0e3e977",
+        "decreto-c4a182f5e6",
         "decreto-d8bca9921c",
         "decreto-e197252cb5",
-        "home-4d00222eb2",
-        "home-c0bd26709c",
         "stato-c14469cd07"
       ]
     },
@@ -460,30 +509,107 @@
       "altri_titoli": [
         "bollettino del 3 dicembre 2026, V Commissione",
         "bollettino della Camera del 3 dicembre 2026, V Commissione, pagg. 32-34",
-        "bollettino della V Commissione del 3 dicembre 2026",
         "bollettino della V Commissione del 3 dicembre 2026, pagg. 8-10 e allegati 1 e 3",
         "bollettino della V Commissione del 3 dicembre 2026, pp. 32-34",
-        "bollettino della V Commissione del 3 dicembre 2026, pp. 5-34",
         "bollettino n. 775, V Commissione, pagg. 5-34"
       ],
       "ufficiale": true,
       "dominio": "documenti.camera.it",
       "affermazioni": [
-        "decreto-01d62e0bec",
         "decreto-f73aebe753",
-        "home-b97b0801e9",
-        "home-c0bd26709c",
-        "manovra-2027-0809175f63",
-        "manovra-2027-c98caf8904",
-        "manovra-famiglie-8341e0360a",
-        "manovra-pensioni-969505347f",
+        "manovra-2027-767b32b5a6",
+        "manovra-famiglie-c71254a4a1",
+        "manovra-pensioni-55f9212e6d",
         "stato-0b9e40c8ac",
+        "stato-237578dc85",
         "stato-406d2a68e9",
+        "stato-77e4474313",
         "stato-79314f97a8",
         "stato-8d0acd48d8",
-        "stato-bc68717e84",
-        "stato-d0ac32e760",
-        "stato-db43a62aa8"
+        "stato-cd25d9bb0d"
+      ]
+    },
+    {
+      "url": "https://documenti.camera.it/leg19/resoconti/commissioni/bollettini/pdf/2026/12/09/leg.19.bol0776.data20261209.com02.pdf",
+      "titolo": "bollettino della II Commissione del 9 dicembre 2026, p. 28",
+      "altri_titoli": [
+        "bollettino della II Commissione del 9 dicembre 2026, pp. 27-28",
+        "bollettino della II Commissione del 9 dicembre 2026, pp. 27-28 e allegato"
+      ],
+      "ufficiale": true,
+      "dominio": "documenti.camera.it",
+      "affermazioni": [
+        "decreto-47a1d0668a",
+        "decreto-69ab69e135",
+        "decreto-b62151b7e1",
+        "home-acb777109d",
+        "stato-0a0f33f258",
+        "stato-9cbdaf2342"
+      ]
+    },
+    {
+      "url": "https://documenti.camera.it/leg19/resoconti/commissioni/bollettini/pdf/2026/12/09/leg.19.bol0776.data20261209.com05.pdf",
+      "titolo": "bollettino del 9 dicembre 2026",
+      "altri_titoli": [
+        "bollettino del 9 dicembre 2026, V Commissione",
+        "bollettino della Camera del 9 dicembre 2026, V Commissione, p. 37",
+        "bollettino della V Commissione del 9 dicembre 2026",
+        "bollettino della V Commissione del 9 dicembre 2026, p. 37",
+        "bollettino della V Commissione del 9 dicembre 2026, pp. 60-83",
+        "bollettino n. 776, V Commissione, pp. 60-83"
+      ],
+      "ufficiale": true,
+      "dominio": "documenti.camera.it",
+      "affermazioni": [
+        "decreto-4c296490fb",
+        "home-828dc28b76",
+        "manovra-2027-767b32b5a6",
+        "manovra-2027-84640ebd2e",
+        "manovra-famiglie-872063689c",
+        "manovra-pensioni-55f9212e6d",
+        "stato-1568232236",
+        "stato-237578dc85",
+        "stato-406d2a68e9",
+        "stato-77e4474313",
+        "stato-79314f97a8",
+        "stato-8d0acd48d8",
+        "stato-d7eb7696ef",
+        "stato-e91ef60e21"
+      ]
+    },
+    {
+      "url": "https://documenti.camera.it/leg19/resoconti/commissioni/bollettini/pdf/2026/12/10/leg.19.bol0777.data20261210.com05.pdf",
+      "titolo": "bollettino del 10 dicembre 2026",
+      "altri_titoli": [
+        "bollettino del 10 dicembre 2026, V Commissione",
+        "bollettino del 10 dicembre 2026, pp. 34-44",
+        "bollettino n. 777, V Commissione, pp. 34-44"
+      ],
+      "ufficiale": true,
+      "dominio": "documenti.camera.it",
+      "affermazioni": [
+        "home-828dc28b76",
+        "manovra-2027-767b32b5a6",
+        "manovra-2027-84640ebd2e",
+        "manovra-famiglie-872063689c",
+        "stato-237578dc85",
+        "stato-406d2a68e9",
+        "stato-6c3d8c531a",
+        "stato-77e4474313",
+        "stato-79314f97a8",
+        "stato-8d0acd48d8",
+        "stato-d7eb7696ef"
+      ]
+    },
+    {
+      "url": "https://eur-lex.europa.eu/eli/dir/2015/1535/oj",
+      "titolo": "direttiva (UE) 2015/1535",
+      "altri_titoli": [],
+      "ufficiale": true,
+      "dominio": "eur-lex.europa.eu",
+      "affermazioni": [
+        "decreto-99a69f9d2f",
+        "stato-2a5bb18e42"
       ]
     },
     {
@@ -494,6 +620,16 @@
       "dominio": "eur-lex.europa.eu",
       "affermazioni": [
         "bussola-completa-0b215667be"
+      ]
+    },
+    {
+      "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/HTML/?uri=CELEX:32015L1535",
+      "titolo": "direttiva (UE) 2015/1535, artt. 5 e 6",
+      "altri_titoli": [],
+      "ufficiale": true,
+      "dominio": "eur-lex.europa.eu",
+      "affermazioni": [
+        "decreto-b62151b7e1"
       ]
     },
     {
@@ -518,16 +654,30 @@
       "dominio": "scioperi.mit.gov.it",
       "affermazioni": [
         "bussola-completa-1400898a4b",
+        "bussola-completa-2a21983f87",
         "bussola-completa-2f69977915",
-        "bussola-completa-73e31ed616",
         "bussola-completa-7430bc2e53",
-        "bussola-completa-812b3e0d40",
         "bussola-completa-950b265a27",
         "bussola-completa-9bd93eabcd",
         "bussola-completa-a76a5ed6a0",
         "bussola-completa-a7e68dedea",
         "bussola-completa-ddbfb9d071",
-        "bussola-completa-ddfc6f9fac"
+        "bussola-completa-ddfc6f9fac",
+        "bussola-completa-e195c28f2e",
+        "sciopero-fb79acc54f"
+      ]
+    },
+    {
+      "url": "https://scioperi.mit.gov.it/scioperi?stato=2&dataInizio=2026-12-01&dataFine=2026-12-15&per_page=100&sort=dataInizio&direction=asc",
+      "titolo": "prospetto MIT, scioperi del 1–15 dicembre 2026",
+      "altri_titoli": [
+        "prospetto del MIT"
+      ],
+      "ufficiale": true,
+      "dominio": "scioperi.mit.gov.it",
+      "affermazioni": [
+        "bussola-completa-e195c28f2e",
+        "sciopero-77ccd44196"
       ]
     },
     {
@@ -576,34 +726,23 @@
       ]
     },
     {
-      "url": "https://www.camera.it/application/xmanager/projects/camera/file/conoscere_la_camera/regolamento_camera_25_settembre_2012.pdf",
-      "titolo": "art. 116, c. 3, Regolamento della Camera",
-      "altri_titoli": [],
-      "ufficiale": true,
-      "dominio": "www.camera.it",
-      "affermazioni": [
-        "decreto-7c4a8d27c3",
-        "home-08427b8c72",
-        "home-7c4a8d27c3",
-        "stato-7c4a8d27c3"
-      ]
-    },
-    {
       "url": "https://www.camera.it/leg19/1099?shadow_organo_parlamentare=3505",
       "titolo": "convocazione",
       "altri_titoli": [
-        "convocazione del 7 dicembre 2026",
+        "convocazione del 15 dicembre 2026",
         "convocazione della V Commissione",
-        "convocazione della V Commissione del 7 dicembre 2026"
+        "convocazione della V Commissione, aggiornata alle ore 17 del 15 dicembre 2026"
       ],
       "ufficiale": true,
       "dominio": "www.camera.it",
       "affermazioni": [
-        "home-f92d2bf01c",
-        "manovra-2027-0809175f63",
-        "manovra-2027-c98caf8904",
-        "manovra-pensioni-969505347f",
-        "stato-db43a62aa8"
+        "home-27d1d3ef98",
+        "home-8866527366",
+        "manovra-2027-767b32b5a6",
+        "manovra-2027-84640ebd2e",
+        "manovra-pensioni-55f9212e6d",
+        "stato-b0e42316f3",
+        "stato-cd25d9bb0d"
       ]
     },
     {
@@ -613,8 +752,12 @@
       "ufficiale": true,
       "dominio": "www.camera.it",
       "affermazioni": [
-        "manovra-2027-d679406ac5",
-        "stato-96db87a0bb"
+        "home-4139d5ad23",
+        "manovra-2027-19f6da5e87",
+        "manovra-2027-a472623d45",
+        "stato-0295ce1f49",
+        "stato-02994ee4f7",
+        "stato-b0e42316f3"
       ]
     },
     {
@@ -644,15 +787,21 @@
       "ufficiale": true,
       "dominio": "www.camera.it",
       "affermazioni": [
-        "bussola-completa-b642b78d31",
-        "decreto-01d62e0bec",
-        "decreto-8f99a1d082",
-        "decreto-f28e2048f9",
-        "home-c0bd26709c",
-        "stato-6f484dc2ce",
-        "stato-b965b00807",
+        "bussola-completa-3bdd24a243",
+        "bussola-completa-d3b8af35f7",
+        "decreto-5e63043365",
+        "decreto-69ab69e135",
+        "decreto-7273236629",
+        "decreto-d4ac2cfa58",
+        "decreto-e9a921fe51",
+        "home-21c8c2c897",
+        "home-c7bdac3ed0",
+        "stato-2301b3581e",
+        "stato-2511e92a47",
+        "stato-326b264c69",
         "stato-ba4bb014ae",
         "stato-c14469cd07",
+        "stato-d4ac2cfa58",
         "stato-d64aa69daa"
       ]
     },
@@ -666,18 +815,20 @@
       "dominio": "www.camera.it",
       "affermazioni": [
         "manovra-2027-0672e2d2ee",
+        "manovra-2027-4ab3e6b394",
         "manovra-2027-5d3f1d2dd7",
         "manovra-2027-63d2b9f420",
+        "manovra-2027-77e4474313",
         "manovra-2027-8d0acd48d8",
         "manovra-2027-d82f26d5b3",
         "manovra-2027-dbe3c24e23",
-        "manovra-2027-ddc7cd0026",
+        "stato-237578dc85",
         "stato-406d2a68e9",
         "stato-5961bafde3",
+        "stato-77e4474313",
         "stato-7887362eee",
         "stato-79314f97a8",
-        "stato-8d0acd48d8",
-        "stato-d0ac32e760"
+        "stato-8d0acd48d8"
       ]
     },
     {
@@ -690,34 +841,51 @@
       "dominio": "www.camera.it",
       "affermazioni": [
         "bollo-auto-e56654c113",
-        "home-b97b0801e9",
-        "home-f92d2bf01c",
+        "home-828dc28b76",
         "manovra-2027-0672e2d2ee",
-        "manovra-2027-0809175f63",
+        "manovra-2027-4ab3e6b394",
         "manovra-2027-4b26c4d793",
         "manovra-2027-5d3f1d2dd7",
         "manovra-2027-63d2b9f420",
+        "manovra-2027-767b32b5a6",
+        "manovra-2027-77e4474313",
+        "manovra-2027-84640ebd2e",
         "manovra-2027-8d0acd48d8",
+        "manovra-2027-a472623d45",
         "manovra-2027-c0f8e318a8",
-        "manovra-2027-c98caf8904",
-        "manovra-2027-d679406ac5",
         "manovra-2027-d82f26d5b3",
         "manovra-2027-dbe3c24e23",
-        "manovra-2027-ddc7cd0026",
         "manovra-carta-sanitaria-45bcee007b",
         "manovra-famiglie-45bcee007b",
         "manovra-irpef-45bcee007b",
         "manovra-pensioni-45bcee007b",
+        "stato-0295ce1f49",
+        "stato-237578dc85",
         "stato-406d2a68e9",
         "stato-5feba8f9c3",
+        "stato-77e4474313",
         "stato-7887362eee",
         "stato-79314f97a8",
         "stato-8d0acd48d8",
-        "stato-96db87a0bb",
-        "stato-bc68717e84",
-        "stato-d0ac32e760",
+        "stato-cd25d9bb0d",
         "stato-d5c957fd26",
-        "stato-db43a62aa8"
+        "stato-d7eb7696ef"
+      ]
+    },
+    {
+      "url": "https://www.camera.it/leg19/126?idDocumento=3212&leg=19",
+      "titolo": "scheda AC 3212",
+      "altri_titoli": [],
+      "ufficiale": true,
+      "dominio": "www.camera.it",
+      "affermazioni": [
+        "home-000c1e06d6",
+        "home-60fbc2ece6",
+        "home-b93e01ec8c",
+        "home-d90463251c",
+        "stato-6c431c5432",
+        "stato-bc018af0b3",
+        "stato-c3a8ab4a8c"
       ]
     },
     {
@@ -728,7 +896,6 @@
       "dominio": "www.camera.it",
       "affermazioni": [
         "diesel-euro5-fc49beba53",
-        "home-f55b20c310",
         "stato-31ab611876",
         "stato-69518f77a5",
         "stato-70a1d46ef0",
@@ -754,18 +921,19 @@
         "decreto-e516417bb8",
         "stato-0b9e40c8ac",
         "stato-0fec9cf14b",
-        "stato-2a4092677f",
+        "stato-3c2aa96791",
         "stato-48de1a4681",
         "stato-6758557c78",
-        "stato-7c4a8d27c3",
         "stato-7dc7b67df9",
-        "stato-81dc29672a",
         "stato-8ee76a0280",
         "stato-92ef125c46",
+        "stato-9cbdaf2342",
         "stato-ba4bb014ae",
         "stato-bf08471979",
         "stato-c14469cd07",
-        "stato-e099f5ca99"
+        "stato-e099f5ca99",
+        "stato-e6b40f71b1",
+        "stato-e91ef60e21"
       ]
     },
     {
@@ -841,18 +1009,71 @@
       ]
     },
     {
-      "url": "https://www.camera.it/leg19/410?idSeduta=0757&tipo=sommario",
-      "titolo": "resoconto sommario della seduta n. 757",
-      "altri_titoli": [
-        "resoconto sommario della seduta n. 757 del 4 dicembre 2026"
-      ],
+      "url": "https://www.camera.it/leg19/410?idSeduta=0758&tipo=sommario",
+      "titolo": "resoconto sommario della seduta n. 758",
+      "altri_titoli": [],
       "ufficiale": true,
       "dominio": "www.camera.it",
       "affermazioni": [
-        "decreto-01d62e0bec",
-        "home-c0bd26709c",
-        "home-d58f016100",
-        "stato-81dc29672a"
+        "decreto-69ab69e135",
+        "home-21c8c2c897",
+        "stato-9cbdaf2342"
+      ]
+    },
+    {
+      "url": "https://www.camera.it/leg19/410?idSeduta=0758&tipo=stenografico",
+      "titolo": "resoconto stenografico",
+      "altri_titoli": [],
+      "ufficiale": true,
+      "dominio": "www.camera.it",
+      "affermazioni": [
+        "stato-9cbdaf2342"
+      ]
+    },
+    {
+      "url": "https://www.camera.it/leg19/410?idSeduta=0759&tipo=sommario",
+      "titolo": "resoconto sommario della seduta n. 759",
+      "altri_titoli": [],
+      "ufficiale": true,
+      "dominio": "www.camera.it",
+      "affermazioni": [
+        "bussola-completa-3bdd24a243",
+        "bussola-completa-d3b8af35f7",
+        "decreto-65fd22164d",
+        "decreto-69ab69e135",
+        "home-21c8c2c897",
+        "stato-9cbdaf2342"
+      ]
+    },
+    {
+      "url": "https://www.camera.it/leg19/410?idSeduta=0759&tipo=stenografico",
+      "titolo": "resoconto stenografico",
+      "altri_titoli": [],
+      "ufficiale": true,
+      "dominio": "www.camera.it",
+      "affermazioni": [
+        "stato-9cbdaf2342"
+      ]
+    },
+    {
+      "url": "https://www.camera.it/leg19/410?idSeduta=0761&tipo=sommario",
+      "titolo": "resoconto sommario della seduta n. 761",
+      "altri_titoli": [],
+      "ufficiale": true,
+      "dominio": "www.camera.it",
+      "affermazioni": [
+        "stato-bc018af0b3"
+      ]
+    },
+    {
+      "url": "https://www.camera.it/leg19/410?idSeduta=0762&tipo=sommario",
+      "titolo": "resoconto sommario della seduta n. 762",
+      "altri_titoli": [],
+      "ufficiale": true,
+      "dominio": "www.camera.it",
+      "affermazioni": [
+        "home-000c1e06d6",
+        "stato-bc018af0b3"
       ]
     },
     {
@@ -886,12 +1107,15 @@
     {
       "url": "https://www.cgsse.it/attivita/interventi-preventivi",
       "titolo": "interventi preventivi",
-      "altri_titoli": [],
+      "altri_titoli": [
+        "interventi preventivi della Commissione di garanzia"
+      ],
       "ufficiale": true,
       "dominio": "www.cgsse.it",
       "affermazioni": [
-        "bussola-completa-812b3e0d40",
-        "bussola-completa-a76a5ed6a0"
+        "bussola-completa-2a21983f87",
+        "bussola-completa-a76a5ed6a0",
+        "sciopero-fb79acc54f"
       ]
     },
     {
@@ -966,7 +1190,7 @@
       "dominio": "www.cortecostituzionale.it",
       "affermazioni": [
         "analisi-dl-190-2026-b6cc3c6ed0",
-        "bussola-completa-fd37b14f45"
+        "bussola-completa-0fa25c35d1"
       ]
     },
     {
@@ -1035,6 +1259,36 @@
         "bussola-completa-3c54c2176f",
         "diritti-8ffa5cd44f",
         "presidio-8ffa5cd44f"
+      ]
+    },
+    {
+      "url": "https://www.cortecostituzionale.it/ultimo-deposito",
+      "titolo": "Ultimo deposito",
+      "altri_titoli": [],
+      "ufficiale": true,
+      "dominio": "www.cortecostituzionale.it",
+      "affermazioni": [
+        "bussola-completa-59af46c487"
+      ]
+    },
+    {
+      "url": "https://www.cortecostituzionale.it/uploads/calendar/ruolo-cause-01-12-2026-sito-6aff148cc69c7.pdf",
+      "titolo": "ruolo del 1 dicembre 2026",
+      "altri_titoli": [],
+      "ufficiale": true,
+      "dominio": "www.cortecostituzionale.it",
+      "affermazioni": [
+        "bussola-completa-59af46c487"
+      ]
+    },
+    {
+      "url": "https://www.cortecostituzionale.it/uploads/calendar/ruolo-cause-cc-15-12-2026-sito-6b1a607e9a7b9.pdf",
+      "titolo": "ruolo del 15 dicembre 2026",
+      "altri_titoli": [],
+      "ufficiale": true,
+      "dominio": "www.cortecostituzionale.it",
+      "affermazioni": [
+        "bussola-completa-59af46c487"
       ]
     },
     {
@@ -1259,7 +1513,6 @@
         "diesel-euro5-4ee6265184",
         "diesel-euro5-66abe358e2",
         "diesel-euro5-fc49beba53",
-        "home-4a627e37e5",
         "stato-31ab611876",
         "stato-69518f77a5",
         "stato-70a1d46ef0",
@@ -1339,11 +1592,11 @@
         "corteo-461f029101",
         "corteo-47064edd45",
         "corteo-74c8f128b7",
+        "corteo-7ad0e9cd95",
         "corteo-7ad6c539c7",
         "corteo-7c2cafcb63",
         "corteo-9e411f20b6",
         "corteo-a1d81b85d5",
-        "corteo-aacebe4346",
         "corteo-b42394152d",
         "corteo-d2d0488a37",
         "corteo-e4d23787b5",
@@ -1369,9 +1622,9 @@
         "decreto-e2a812fbcf",
         "decreto-f94853ca6a",
         "diritti-1a23b8a6bc",
-        "diritti-8ec532197e",
         "diritti-9e4d1a164d",
         "diritti-ad81c5d70a",
+        "diritti-ae84a7047e",
         "esempio-0ea50d4b64",
         "esempio-48b94ac23d",
         "esempio-5bc1ef9586",
@@ -1381,26 +1634,27 @@
         "esempio-8a1d8b87c8",
         "esempio-cd66f963f2",
         "esempio-de998e6fc3",
-        "home-293a0794b9",
-        "home-4d00222eb2",
+        "home-124c67b5d5",
         "presidio-1d2483c03a",
         "presidio-a97cdb537f",
         "sciopero-fd10932766",
         "stato-0b9e40c8ac",
         "stato-0fec9cf14b",
-        "stato-2a4092677f",
+        "stato-3c2aa96791",
         "stato-3d6a12bf48",
         "stato-48de1a4681",
         "stato-6758557c78",
-        "stato-7c4a8d27c3",
         "stato-7dc7b67df9",
-        "stato-81dc29672a",
         "stato-8ee76a0280",
         "stato-92ef125c46",
+        "stato-9cbdaf2342",
+        "stato-acedf350bd",
         "stato-ba4bb014ae",
         "stato-bf08471979",
         "stato-c14469cd07",
-        "stato-e099f5ca99"
+        "stato-e099f5ca99",
+        "stato-e6b40f71b1",
+        "stato-e91ef60e21"
       ]
     },
     {
@@ -1414,13 +1668,15 @@
       "dominio": "www.gazzettaufficiale.it",
       "affermazioni": [
         "analisi-dl-190-2026-7059eefe64",
-        "home-4a02d1ac89",
-        "stato-228e6c73b6",
+        "home-abf83d1634",
+        "home-b93e01ec8c",
         "stato-49cd910211",
         "stato-574dfe7dd5",
         "stato-702ae70c9f",
+        "stato-79ddf82010",
         "stato-99631721dd",
-        "stato-c7531e771a",
+        "stato-abbd4ae291",
+        "stato-bc018af0b3",
         "stato-da1388036c"
       ]
     },
@@ -1468,7 +1724,6 @@
       "affermazioni": [
         "diesel-euro5-fa2affcc21",
         "diesel-euro5-fc49beba53",
-        "home-f55b20c310",
         "stato-f432ca8649"
       ]
     },
@@ -1484,10 +1739,42 @@
       "affermazioni": [
         "diesel-euro5-fa2affcc21",
         "diesel-euro5-fc49beba53",
-        "home-f55b20c310",
         "stato-5d3df67880",
         "stato-69518f77a5",
         "stato-f432ca8649"
+      ]
+    },
+    {
+      "url": "https://www.gazzettaufficiale.it/gazzetta/corte_costituzionale/caricaDettaglio?dataPubblicazioneGazzetta=2026-12-02&numeroGazzetta=48&elenco30giorni=true",
+      "titolo": "GU 1ª Serie speciale n. 48",
+      "altri_titoli": [],
+      "ufficiale": true,
+      "dominio": "www.gazzettaufficiale.it",
+      "affermazioni": [
+        "bussola-completa-59af46c487"
+      ]
+    },
+    {
+      "url": "https://www.gazzettaufficiale.it/gazzetta/corte_costituzionale/caricaDettaglio?dataPubblicazioneGazzetta=2026-12-09&numeroGazzetta=49&elenco30giorni=true",
+      "titolo": "n. 49",
+      "altri_titoli": [],
+      "ufficiale": true,
+      "dominio": "www.gazzettaufficiale.it",
+      "affermazioni": [
+        "bussola-completa-59af46c487"
+      ]
+    },
+    {
+      "url": "https://www.gazzettaufficiale.it/gazzetta/serie_generale/caricaDettaglio?dataPubblicazioneGazzetta=2026-12-15&numeroGazzetta=291",
+      "titolo": "GU Serie Generale n. 291 del 15 dicembre 2026",
+      "altri_titoli": [
+        "GU n. 291 del 15 dicembre 2026"
+      ],
+      "ufficiale": true,
+      "dominio": "www.gazzettaufficiale.it",
+      "affermazioni": [
+        "decreto-b4f56f48d2",
+        "stato-acedf350bd"
       ]
     },
     {
@@ -1520,18 +1807,19 @@
         "esempio-2d79a35496",
         "stato-0b9e40c8ac",
         "stato-0fec9cf14b",
-        "stato-2a4092677f",
+        "stato-3c2aa96791",
         "stato-48de1a4681",
         "stato-6758557c78",
-        "stato-7c4a8d27c3",
         "stato-7dc7b67df9",
-        "stato-81dc29672a",
         "stato-8ee76a0280",
         "stato-92ef125c46",
+        "stato-9cbdaf2342",
         "stato-ba4bb014ae",
         "stato-bf08471979",
         "stato-c14469cd07",
-        "stato-e099f5ca99"
+        "stato-e099f5ca99",
+        "stato-e6b40f71b1",
+        "stato-e91ef60e21"
       ]
     },
     {
@@ -1563,8 +1851,10 @@
         "manovra-2027-2f95c3feb4",
         "manovra-2027-33db2c3c6e",
         "manovra-2027-475d05f498",
+        "manovra-2027-4ab3e6b394",
         "manovra-2027-5d3f1d2dd7",
         "manovra-2027-63d2b9f420",
+        "manovra-2027-77e4474313",
         "manovra-2027-7a646da4e9",
         "manovra-2027-854e7339d9",
         "manovra-2027-85fc801cfc",
@@ -1582,13 +1872,13 @@
         "manovra-2027-c0f8e318a8",
         "manovra-2027-d101b1b27f",
         "manovra-2027-d82f26d5b3",
-        "manovra-2027-ddc7cd0026",
         "manovra-irpef-d4a175ce3f",
+        "stato-237578dc85",
         "stato-406d2a68e9",
         "stato-5961bafde3",
+        "stato-77e4474313",
         "stato-79314f97a8",
         "stato-8d0acd48d8",
-        "stato-d0ac32e760",
         "stato-d5c957fd26",
         "stato-e129fbb965"
       ]
@@ -1681,10 +1971,10 @@
         "bussola-completa-2c0ece6264",
         "bussola-completa-3cbaa6fe4f",
         "bussola-completa-45c865e2c8",
+        "bussola-completa-52d46a9220",
         "bussola-completa-652ebd5798",
         "bussola-completa-6d3d9cbe41",
         "bussola-completa-6efd70b3d5",
-        "bussola-completa-75cbb6c7e3",
         "bussola-completa-7f90feba16",
         "bussola-completa-81d0763d27",
         "bussola-completa-82e2460761",
@@ -1710,25 +2000,27 @@
         "esempio-0e1d6ebb19",
         "esempio-0e3736fc21",
         "esempio-d53dbb1a51",
-        "home-293a0794b9",
+        "home-124c67b5d5",
+        "home-27d1d3ef98",
         "home-3f5e1424e1",
-        "home-4a02d1ac89",
-        "home-f92d2bf01c",
+        "home-b93e01ec8c",
         "manovra-2027-0672e2d2ee",
         "manovra-2027-13829ce0d5",
+        "manovra-2027-4ab3e6b394",
         "manovra-2027-5d3f1d2dd7",
         "manovra-2027-5f5b311096",
         "manovra-2027-63d2b9f420",
+        "manovra-2027-77e4474313",
         "manovra-2027-8d0acd48d8",
         "manovra-2027-d82f26d5b3",
-        "manovra-2027-ddc7cd0026",
         "presidio-af9a350a8b",
-        "stato-223d053afc",
+        "stato-237578dc85",
         "stato-406d2a68e9",
+        "stato-6032ff2c0d",
+        "stato-77e4474313",
         "stato-79314f97a8",
         "stato-8d0acd48d8",
-        "stato-bf08471979",
-        "stato-d0ac32e760"
+        "stato-bf08471979"
       ]
     },
     {
@@ -1792,8 +2084,8 @@
       "ufficiale": true,
       "dominio": "www.normattiva.it",
       "affermazioni": [
-        "home-293a0794b9",
-        "home-4a02d1ac89"
+        "home-124c67b5d5",
+        "home-b93e01ec8c"
       ]
     },
     {
@@ -1807,21 +2099,23 @@
       "ufficiale": true,
       "dominio": "www.normattiva.it",
       "affermazioni": [
+        "home-27d1d3ef98",
         "home-3f5e1424e1",
-        "home-f92d2bf01c",
         "manovra-2027-0672e2d2ee",
         "manovra-2027-13829ce0d5",
+        "manovra-2027-4ab3e6b394",
         "manovra-2027-5d3f1d2dd7",
         "manovra-2027-5f5b311096",
         "manovra-2027-63d2b9f420",
+        "manovra-2027-77e4474313",
         "manovra-2027-8d0acd48d8",
         "manovra-2027-d82f26d5b3",
-        "manovra-2027-ddc7cd0026",
-        "stato-223d053afc",
+        "stato-237578dc85",
         "stato-406d2a68e9",
+        "stato-6032ff2c0d",
+        "stato-77e4474313",
         "stato-79314f97a8",
-        "stato-8d0acd48d8",
-        "stato-d0ac32e760"
+        "stato-8d0acd48d8"
       ]
     },
     {
@@ -1985,7 +2279,7 @@
       "ufficiale": true,
       "dominio": "www.normattiva.it",
       "affermazioni": [
-        "manovra-2027-c98caf8904",
+        "manovra-2027-767b32b5a6",
         "stato-5feba8f9c3"
       ]
     },
@@ -1996,7 +2290,7 @@
       "ufficiale": true,
       "dominio": "www.normattiva.it",
       "affermazioni": [
-        "manovra-2027-c98caf8904",
+        "manovra-2027-767b32b5a6",
         "stato-5feba8f9c3"
       ]
     },
@@ -2061,7 +2355,6 @@
       "titolo": "D.L. 167/2026",
       "altri_titoli": [
         "Normattiva",
-        "art. 1 D.L. 167/2026",
         "art. 1 su Normattiva",
         "decreto"
       ],
@@ -2071,7 +2364,6 @@
         "diesel-euro5-2a0cd4ead1",
         "diesel-euro5-4ee6265184",
         "diesel-euro5-fa2affcc21",
-        "home-4a627e37e5",
         "stato-31ab611876",
         "stato-70a1d46ef0",
         "stato-97f65b8b9d",
@@ -2386,8 +2678,10 @@
       "ufficiale": true,
       "dominio": "www.normattiva.it",
       "affermazioni": [
-        "decreto-91c34834f4",
-        "home-4d00222eb2"
+        "bussola-completa-d3b8af35f7",
+        "decreto-279e8b7af8",
+        "home-abf83d1634",
+        "home-acb777109d"
       ]
     },
     {
@@ -2518,22 +2812,24 @@
       "ufficiale": true,
       "dominio": "www.normattiva.it",
       "affermazioni": [
+        "home-27d1d3ef98",
         "home-3f5e1424e1",
-        "home-f92d2bf01c",
         "manovra-2027-0672e2d2ee",
         "manovra-2027-13829ce0d5",
         "manovra-2027-463e89dc36",
+        "manovra-2027-4ab3e6b394",
         "manovra-2027-5d3f1d2dd7",
         "manovra-2027-5f5b311096",
         "manovra-2027-63d2b9f420",
+        "manovra-2027-77e4474313",
         "manovra-2027-8d0acd48d8",
         "manovra-2027-d82f26d5b3",
-        "manovra-2027-ddc7cd0026",
-        "stato-223d053afc",
+        "stato-237578dc85",
         "stato-406d2a68e9",
+        "stato-6032ff2c0d",
+        "stato-77e4474313",
         "stato-79314f97a8",
-        "stato-8d0acd48d8",
-        "stato-d0ac32e760"
+        "stato-8d0acd48d8"
       ]
     },
     {
@@ -2545,21 +2841,23 @@
       "ufficiale": true,
       "dominio": "www.normattiva.it",
       "affermazioni": [
+        "home-27d1d3ef98",
         "home-3f5e1424e1",
-        "home-f92d2bf01c",
         "manovra-2027-0672e2d2ee",
         "manovra-2027-13829ce0d5",
+        "manovra-2027-4ab3e6b394",
         "manovra-2027-5d3f1d2dd7",
         "manovra-2027-5f5b311096",
         "manovra-2027-63d2b9f420",
+        "manovra-2027-77e4474313",
         "manovra-2027-8d0acd48d8",
         "manovra-2027-d82f26d5b3",
-        "manovra-2027-ddc7cd0026",
-        "stato-223d053afc",
+        "stato-237578dc85",
         "stato-406d2a68e9",
+        "stato-6032ff2c0d",
+        "stato-77e4474313",
         "stato-79314f97a8",
-        "stato-8d0acd48d8",
-        "stato-d0ac32e760"
+        "stato-8d0acd48d8"
       ]
     },
     {
@@ -2658,11 +2956,12 @@
         "bussola-completa-1d0b5bc4fb",
         "bussola-completa-31c9fddbe5",
         "bussola-completa-343ad923da",
+        "bussola-completa-52d46a9220",
         "bussola-completa-530a414f4e",
+        "bussola-completa-59af46c487",
         "bussola-completa-5f0a042a86",
         "bussola-completa-6d76ac282f",
         "bussola-completa-72615418a0",
-        "bussola-completa-75cbb6c7e3",
         "bussola-completa-7833271bfe",
         "bussola-completa-9b48beda88",
         "bussola-completa-a6a9ccdfec",
@@ -2676,6 +2975,7 @@
         "decreto-0183f494cf",
         "decreto-3bbbd9ddf7",
         "decreto-3e3e73de5c",
+        "decreto-47a1d0668a",
         "decreto-5460b7e64f",
         "decreto-693cf7f6ed",
         "decreto-8108273dbd",
@@ -2693,7 +2993,8 @@
         "esempio-67c03be378",
         "esempio-8108273dbd",
         "esempio-d53dbb1a51",
-        "home-4d00222eb2",
+        "home-acb777109d",
+        "stato-0a0f33f258",
         "stato-d64aa69daa"
       ]
     },
@@ -2900,18 +3201,6 @@
         "bussola-completa-0da44c84bc",
         "bussola-completa-2c0ece6264",
         "bussola-completa-dced647128"
-      ]
-    },
-    {
-      "url": "https://www.senato.it/leggi-e-documenti/disegni-di-legge/scheda-ddl?did=60553",
-      "titolo": "scheda AS 2074",
-      "altri_titoli": [],
-      "ufficiale": true,
-      "dominio": "www.senato.it",
-      "affermazioni": [
-        "home-4a02d1ac89",
-        "stato-228e6c73b6",
-        "stato-a135ab17ac"
       ]
     },
     {
