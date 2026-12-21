@@ -4,7 +4,7 @@
   "repository": "https://github.com/BilanciaCivica/bilancia-civica",
   "documentazione": "https://github.com/BilanciaCivica/bilancia-civica/blob/main/DATI.md",
   "versione_schema": "1.0.3",
-  "generato_il": "2026-12-15T22:30:00+01:00",
+  "generato_il": "2026-12-21T09:50:00+01:00",
   "licenza": {
     "testi": "CC BY-SA 4.0",
     "url": "https://creativecommons.org/licenses/by-sa/4.0/deed.it",
@@ -12,7 +12,7 @@
     "esclusioni": "Sono esclusi dalla licenza i testi degli atti ufficiali, non protetti dal diritto d'autore (art. 5 L. 633/1941), e le citazioni di terzi, che restano dei rispettivi autori (art. 70 L. 633/1941)."
   },
   "avvertenza": "Contenuti informativi, non consulenza legale. Le fonti ufficiali restano il riferimento; per un caso concreto è opportuno rivolgersi a un avvocato, a un sindacato, a un patronato o a un'associazione di tutela dei diritti.",
-  "testi_aggiornati_al": "15/12/2026, ore 22:30 (ora di Roma)",
+  "testi_aggiornati_al": "21/12/2026, ore 09:50 (ora di Roma)",
   "nota_generato_il": "Coincide con la data di aggiornamento dei testi: due generazioni dagli stessi testi producono file identici.",
   "etichette": {
     "FATTO": "si può controllare sulla fonte indicata (legge, sentenza, atto ufficiale)",
@@ -21,23 +21,23 @@
     "DA VERIFICARE": "non ancora confermato da una fonte ufficiale: diciamo cosa manca"
   },
   "conteggi": {
-    "affermazioni": 662,
+    "affermazioni": 655,
     "per_etichetta": {
-      "FATTO": 511,
+      "FATTO": 505,
       "STIMA": 14,
       "INTERPRETAZIONE": 19,
-      "DA VERIFICARE": 118
+      "DA VERIFICARE": 117
     },
     "per_tema": {
       "presidi": 71,
       "cortei": 42,
       "sciopero": 69,
-      "decreto-sicurezza": 159,
+      "decreto-sicurezza": 157,
       "autotrasporto": 19,
-      "legge-di-bilancio": 77,
+      "legge-di-bilancio": 74,
       "bollo-auto": 73,
       "diesel-euro5": 47,
-      "generale": 105
+      "generale": 103
     },
     "per_pagina": {
       "index.html": 14,
@@ -45,9 +45,9 @@
       "presidio.html": 14,
       "corteo.html": 27,
       "sciopero.html": 8,
-      "decreto.html": 48,
+      "decreto.html": 49,
       "esempio.html": 20,
-      "stato.html": 78,
+      "stato.html": 76,
       "bollo-auto.html": 45,
       "bollo-sono-esente.html": 18,
       "diesel-euro5.html": 34,
@@ -57,11 +57,11 @@
       "manovra-famiglie.html": 24,
       "manovra-pensioni.html": 27,
       "manovra-carta-sanitaria.html": 15,
-      "bussola-completa.html": 137,
-      "analisi-dl-190-2026.html": 32
+      "bussola-completa.html": 133,
+      "analisi-dl-190-2026.html": 30
     },
-    "fonti": 183,
-    "fonti_ufficiali": 176,
+    "fonti": 179,
+    "fonti_ufficiali": 172,
     "affermazioni_senza_fonte_collegata": 19
   },
   "controllo_estrazione": {
@@ -96,10 +96,10 @@
       "affermazioni": 8
     },
     "decreto.html": {
-      "badge": 32,
+      "badge": 33,
       "esempio": 0,
       "intestazione": 4,
-      "affermazioni": 48
+      "affermazioni": 49
     },
     "esempio.html": {
       "badge": 11,
@@ -108,10 +108,10 @@
       "affermazioni": 20
     },
     "stato.html": {
-      "badge": 58,
+      "badge": 56,
       "esempio": 0,
       "intestazione": 4,
-      "affermazioni": 78
+      "affermazioni": 76
     },
     "bollo-auto.html": {
       "badge": 34,
@@ -180,16 +180,16 @@
       "affermazioni": 0
     },
     "bussola-completa.html": {
-      "badge": 116,
+      "badge": 112,
       "esempio": 4,
       "intestazione": 8,
-      "affermazioni": 137
+      "affermazioni": 133
     },
     "analisi-dl-190-2026.html": {
-      "badge": 19,
+      "badge": 17,
       "esempio": 0,
       "intestazione": 1,
-      "affermazioni": 32
+      "affermazioni": 30
     },
     "glossario.html": {
       "badge": 4,
